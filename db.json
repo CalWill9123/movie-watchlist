@@ -1,0 +1,25 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "watched": false,
+      "rating": 5
+    },
+    {
+      "id": "2",
+      "title": "The Dark Knight",
+      "genre": "Action",
+      "watched": true,
+      "rating": 2
+    },
+    {
+      "id": "3",
+      "title": "Interstellar",
+      "genre": "Sci-Fi",
+      "watched": false,
+      "rating": 3
+    }
+  ]
+}
